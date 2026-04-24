@@ -1,0 +1,6 @@
+@GVP.API_HostAddress = http://localhost:5286
+
+GET {{GVP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
